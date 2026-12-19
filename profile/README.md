@@ -38,6 +38,21 @@ Halaman ini adalah pintu masuk ke layanan-layanan tersebut.
 
 <br>
 
+## Makna Tetap Beda
+
+Enam nilai karakter yang ditanamkan kepada seluruh sivitas akademika.
+
+| Huruf | Nilai | Artinya |
+|---|---|---|
+| **TE** | Terampil | Cekatan, gesit, lincah, dan sistematis dalam bekerja. |
+| **TA** | Tanggap | Peka terhadap situasi sekitar dan meresponsnya dengan sungguh-sungguh. |
+| **P** | Peduli | Berempati dan terlibat membantu memecahkan persoalan di masyarakat. |
+| **BE** | Berbudaya | Menghargai dan melestarikan kearifan budaya lokal di tengah keragaman global. |
+| **D** | Dinamis | Fleksibel dan siap beradaptasi dengan perubahan zaman. |
+| **A** | Agamis | Menjunjung tinggi nilai spiritual dan religius dalam berperilaku dan bekerja. |
+
+<br>
+
 ## Layanan
 
 <table>
