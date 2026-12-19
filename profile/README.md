@@ -16,10 +16,6 @@
 
 <br>
 
-**Kampus teknologi dan kesehatan di Cirebon**
-
-<br>
-
 [![Situs resmi](https://img.shields.io/badge/mahardika.ac.id-1B3A8C?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mahardika.ac.id)
 [![Pusdatin](https://img.shields.io/badge/Pusdatin-Mahardika-D9141C?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Pusdatin-Mahardika)
 
